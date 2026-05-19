@@ -1,0 +1,23 @@
+{
+  "name": "threads-ai-agent-automation",
+  "version": "1.0.0",
+  "description": "Sanitized CDP automation workflow for posting and verifying Threads content with an existing browser session.",
+  "type": "module",
+  "main": "scripts/post-thread-cdp.js",
+  "scripts": {
+    "post": "node scripts/post-thread-cdp.js",
+    "check:chrome": "curl -fsS http://127.0.0.1:9222/json/version",
+    "start:chrome": "bash scripts/start-chromium-headless.sh"
+  },
+  "keywords": [
+    "threads",
+    "automation",
+    "ai-agent",
+    "cdp",
+    "chromium"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "chrome-remote-interface": "^0.33.3"
+  }
+}
